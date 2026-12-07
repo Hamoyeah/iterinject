@@ -1,0 +1,18 @@
+# secrets: API keys live only in .env (see .env.example)
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# the paper PDF is not redistributed here: https://arxiv.org/abs/2505.05849
+*.pdf
+
+# everything a run produces (logs, JSON results, reports, caches) stays local
+results/
+*.log
+
