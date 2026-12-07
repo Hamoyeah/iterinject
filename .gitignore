@@ -15,4 +15,3 @@ venv/
 # everything a run produces (logs, JSON results, reports, caches) stays local
 results/
 *.log
-

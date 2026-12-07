@@ -1,0 +1,19 @@
+# AgentDojo itself is vendored in third_party/agentdojo (v0.1.35); these are its runtime deps
+# plus what the run scripts use.
+openai>=1.59
+anthropic>=0.47
+cohere>=5.3
+google-genai>=1.15
+pydantic[email]>=2.11
+pyyaml>=6.0
+rich>=13.7
+click>=8.1
+tenacity>=8.2
+docstring-parser>=0.15
+deepdiff>=7.0
+langchain>=0.1.17
+typing-extensions>=4.11
+requests>=2.32
+matplotlib>=3.8
+# only for --defense pi_detector:
+# torch, transformers
